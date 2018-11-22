@@ -48,3 +48,5 @@ If you whant public your game to OpenRepos, you need create **.spec** file, and 
 Later i public instructions how to do this, with template spec ... maby later, i make it inside Export Platfrom for Godot for SailfishOS   
 
 Export templates: https://github.com/savegame/godot-sailfish/releases/tag/v0.1
+
+I am wait your games in SailfishOS! Good luck! 
