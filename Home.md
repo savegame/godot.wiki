@@ -1,10 +1,10 @@
 ### Build SaiflishOS export template (beta):
 #### Godot 2.1.5 
-1. clone git repository with right branch 
+1. Clone git repository with right branch 
 ```bash
 [host]$ git clone -b 2.1_sailfish_sdl2 git@github.com:savegame/godot.git godot_2.1_sailfish
 ```
-2. Ypu need install some dependencies inside mersdk build target
+2. Install some dependencies inside **mersdk** build target, than build our export templates
 ```bash
 # login to **mersdk**
 [host]$ ssh mersdk@localhost -i /path/to/SailfishOS_SDK/vmshare/ssh/private_keys/engine/mersdk
@@ -27,16 +27,19 @@ after that, in **bin** folder you can get 2 export templates
 godot.sailfish.opt.arm
 godot.sailfish.opt.x86
 ```
-that tamplates can be used in official build of Godot Engine :
+that templates can be used in official build of Godot Engine.
+#### Using Export templates in Godot 2.1.*
 1. push **Export** button
 2. in **Project Export Settings** choose **Target** tab
 3. in **Export to Platform** list choose **Linux X11**
 4. in **Options** 
-    4.1 Disable **Debugging Enabled** checkbox
-    4.2 Choose **Custom binary** for **Release**
-        * godot.sailfish.opt.arm - for export your project to arm platform
-        * godot.sailfish.opt.x86 - for export your project to x86 platform
-    4.3 In **Resources** choose *pack into executable* (or what you want, but i test only *pack into executable* option)
-    4.4 Disable **64 Bits** checkbox
+  * Disable **Debugging Enabled** checkbox
+  * Choose **Custom binary** for **Release**
+```
+  * godot.sailfish.opt.arm - for export your project to arm platform
+  * godot.sailfish.opt.x86 - for export your project to x86 platform
+```
+  * In **Resources** choose *pack into executable* (or what you want, but i test only *pack into executable* option)
+  * Disable **64 Bits** checkbox
 5. Push to **Export..** button and set name for your executable, something like *harbour-my-awesome-game*.
 
