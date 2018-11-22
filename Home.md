@@ -18,7 +18,7 @@ than inside **mersdk** install dependencies
 ```
 than just build export template
 ```bash
-[mersdk]$ cd /home/share/path/to/godot_2.1_sailfish $ it may be /home/src1/path/to/godot_2.1_sailfish
+[mersdk]$ cd /home/share/path/to/godot_2.1_sailfish # it may be /home/src1/path/to/godot_2.1_sailfish
 [mersdk]$ sb2 -t SailfishOS-2.2.0.29-armv7hl scons platform=sailfish tools=no arch=arm target=release
 [mersdk]$ sb2 -t SailfishOS-2.2.0.29-i486 scons platform=sailfish tools=no arch=x86 target=release
 ```
