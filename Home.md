@@ -49,4 +49,4 @@ Later i public instructions how to do this, with template spec ... maby later, i
 
 Export templates: https://github.com/savegame/godot-sailfish/releases/tag/v0.1
 
-I am wait your games in SailfishOS! Good luck! 
+**I am wait your games in SailfishOS! Good luck!**
