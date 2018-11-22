@@ -43,3 +43,6 @@ that templates can be used in official build of Godot Engine.
   * Disable **64 Bits** checkbox
 5. Push to **Export..** button and set name for your executable, something like *harbour-my-awesome-game*.
 
+Now *harbour-my-awesome-game* binary can be run on  target platform, in your phone or tablet 😉
+If you whant public your game to OpenRepos, you need create **.spec** file, and pack your game to RPM. 
+Later i public instructions how to do this, with template spec ... maby later, i make it inside Export Platfrom for Godot for SailfishOS   
